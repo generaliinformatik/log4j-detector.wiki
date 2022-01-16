@@ -1,4 +1,13 @@
+<table>
+<tr>
+<td>
 <img src='https://avatars.githubusercontent.com/u/47818652?s=200&v=4' alt='Generali Github Avatar' />
+</td>
+<td>
+<img src='https://raw.githubusercontent.com/wiki/generaliinformatik/log4j-detector/images/CosmosDirekt_Logo_Color-pos_sRGB.png' alt='Cosmos Logo' />
+</td>
+</tr>
+</table>
 
 # Generali Germany Usage of log4j-detector
 Generali Germany acknowledges and appreciates the log4j-detector Upstream Project by Mergebase.
